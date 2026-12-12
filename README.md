@@ -18,7 +18,7 @@ No internet. No screens. No complicated equipment. Just friends, family, and the
 
 The complete game manual is available in PDF format.
 
-[**Download DC Cricket Manual (PDF)**](./DC-Cricket-Manual-V1.2.pdf)
+[**Download DC Cricket Manual (PDF)**](./DC-Cricket-Manual-V1.3.pdf)
 
 The manual explains:
 - Game setup and table layouts
